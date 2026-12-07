@@ -2,6 +2,10 @@
 
 # Laravel Go LinkedIn Ads
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-linkedin-ads?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-linkedin-ads/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-linkedin-ads/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-linkedin-ads/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-linkedin-ads?style=flat-square)](LICENSE.md)
+
 LinkedIn Marketing API client for [Laravel for Go](https://go.laravel.com): ad accounts, campaigns (list, create, status), campaign analytics, creatives and audience counts.
 
 Go port of [jeffersongoncalves/laravel-linkedin-ads](https://github.com/jeffersongoncalves/laravel-linkedin-ads). Where the PHP package returns `null` on failure, every method here returns an `error`: API failures are a `*linkedinads.APIError` with the body's `message`.
